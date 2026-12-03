@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <museScore version="4.70">
-  <programVersion>4.7.5</programVersion>
-  <programRevision>3654226</programRevision>
+  <programVersion>4.7.7</programVersion>
+  <programRevision>b750c43</programRevision>
   <Score>
     <eid>AiENpPmtIEH_d0+Mxh5d9EH</eid>
     <Division>480</Division>
@@ -84,7 +84,7 @@
         <StaffType group="pitched">
           <name>stdNormal</name>
           </StaffType>
-        <bracket type="0" span="6" col="0" visible="1"/>
+        <bracket type="0" span="7" col="0" visible="1"/>
         <bracket type="2" span="2" col="2" visible="1"/>
         <barLineSpan>1</barLineSpan>
         </Staff>
@@ -259,11 +259,47 @@
           <name>stdNormal</name>
           </StaffType>
         <defaultClef>F</defaultClef>
+        <bracket type="2" span="2" col="1" visible="1"/>
+        <barLineSpan>1</barLineSpan>
         </Staff>
       <trackName>Violoncello</trackName>
       <Instrument id="violoncello">
         <longName>Violoncello</longName>
         <shortName>Vc.</shortName>
+        <trackName>Violoncello</trackName>
+        <minPitchP>36</minPitchP>
+        <maxPitchP>90</maxPitchP>
+        <minPitchA>36</minPitchA>
+        <maxPitchA>67</maxPitchA>
+        <instrumentId>strings.cello</instrumentId>
+        <clef>F</clef>
+        <glissandoStyle>portamento</glissandoStyle>
+        <Channel name="arco">
+          <program value="42"/>
+          <synti>Fluid</synti>
+          </Channel>
+        <Channel name="pizzicato">
+          <program value="45"/>
+          <synti>Fluid</synti>
+          </Channel>
+        <Channel name="tremolo">
+          <program value="44"/>
+          <synti>Fluid</synti>
+          </Channel>
+        </Instrument>
+      </Part>
+    <Part id="7">
+      <Staff>
+        <eid>DU22dRUyRvF_Z0IlW6bOTHO</eid>
+        <StaffType group="pitched">
+          <name>stdNormal</name>
+          </StaffType>
+        <defaultClef>F</defaultClef>
+        </Staff>
+      <trackName>Violoncello 2</trackName>
+      <Instrument id="violoncello">
+        <longName>Violoncello 2</longName>
+        <shortName>Vc. 2</shortName>
         <trackName>Violoncello</trackName>
         <minPitchP>36</minPitchP>
         <maxPitchP>90</maxPitchP>
@@ -5958,7 +5994,7 @@
               <eid>q0ASgwwt79M_mqxz/km9CqD</eid>
               <Segment>
                 <subtype>0</subtype>
-                <offset x="0" y="1.75"/>
+                <offset x="0.384486" y="2.13449"/>
                 <off2 x="0.626362" y="0"/>
                 <eid>V1vca7ixyxD_ib85aTCq9mM</eid>
                 </Segment>
@@ -6444,10 +6480,10 @@
               </next>
             </Spanner>
           <Chord>
-            <eid>t7n5Uzyjx3N_2HF2d0TKV7M</eid>
+            <eid>7zLHis4Vl0E_eg8r94UfttJ</eid>
             <durationType>half</durationType>
             <Note>
-              <eid>mXFcRRZ8HBH_sDGE5lQWB4B</eid>
+              <eid>Ic3HLtt2ChD_f1iZFyncRSP</eid>
               <pitch>64</pitch>
               <tpc>18</tpc>
               </Note>
@@ -8422,32 +8458,167 @@
             <eid>EyZotgm1D9G_Rlq1qaye1WJ</eid>
             <durationType>quarter</durationType>
             </Rest>
-          <Rest>
-            <eid>8f+sDKK9F4L_AvxrxNeDzxB</eid>
+          <Dynamic>
+            <subtype>mp</subtype>
+            <velocity>64</velocity>
+            <eid>nEWGOTfZQTI_2VAxAg15sFM</eid>
+            </Dynamic>
+          <PlayTechAnnotation>
+            <playTechType>pizzicato</playTechType>
+            <eid>fFgOVm8F0UN_PQm4dMEIX0O</eid>
+            <text>pizz.</text>
+            </PlayTechAnnotation>
+          <Chord>
+            <eid>l4t9fm6xUAN_Fo6vvJ635eI</eid>
             <durationType>eighth</durationType>
-            </Rest>
-          <Rest>
-            <eid>2dr+UFDbG/C_jOcwIZ2/FiH</eid>
+            <Note>
+              <eid>g44xNc5i6GC_mVmcW7pq76G</eid>
+              <pitch>61</pitch>
+              <tpc>21</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>A0Q8uMkxL/M_wif0M4o5roM</eid>
             <durationType>eighth</durationType>
-            </Rest>
+            <Note>
+              <eid>97VWZNMxi2K_WoCwvUdy5t</eid>
+              <pitch>56</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <eid>xGVYL3cIj/P_Isj5EiSjN9H</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
+          <Chord>
+            <eid>kv2i6H4PMUP_u5mWQU7PAaB</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>CBHRQpEAjVD_NyoLdXTk0q</eid>
+              <pitch>68</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>jN7RzGSRg4G_130SmVDH4/O</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>eoEFOCgHiQF_92KJ3jKR5QJ</eid>
+              <pitch>64</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>yp9OCGibu9O_zzuCjB6+WJH</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>sQ9XOQzabY_Uzu0Af1F+XD</eid>
+              <pitch>68</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>YokMuBsp8vG_sLxzmvsReKB</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>4UQ0gB58+XJ_cuiHlD4WwxL</eid>
+              <pitch>64</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>SrwwYAF90pG_CDEDpenc3YB</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>Iz0YsCOh0wJ_4F5W4e25pwI</eid>
+              <pitch>68</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>0oxbVsFCxIH_nSti5ux726N</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>W6d+V7SYZKL_iUqT18NvJzM</eid>
+              <pitch>64</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>tB1AZrRKWRG_1Nd73Xk8KwF</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>HeqfdsYvaYD_QbvFuFBWdOF</eid>
+              <pitch>64</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>pzXniVBI5hL_SjTyPBav0VE</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>YggCgTb2hVF_hY0iQgAH80B</eid>
+              <pitch>66</pitch>
+              <tpc>20</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       <Measure>
         <voice>
+          <Chord>
+            <eid>JLm9XtL7HeD_iCFXdTf89zI</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>Rkt6tIXzswL_fRoulpRYlLK</eid>
+              <pitch>63</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
           <Rest>
-            <eid>C6/aoZOMxHC_1vwDx8WZr0O</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <eid>gfW278n5uEH_W090PK1BUrF</eid>
+            <durationType>quarter</durationType>
             </Rest>
+          <Rest>
+            <eid>BBc1haxE5/D_8g5WG2/VGSB</eid>
+            <durationType>eighth</durationType>
+            </Rest>
+          <Dynamic>
+            <subtype>mf</subtype>
+            <velocity>80</velocity>
+            <eid>9aK0z/7EaRJ_XTDMrhu8ViJ</eid>
+            </Dynamic>
+          <Chord>
+            <eid>kbgBtqP8TkC_3DfXsf8f4/B</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>NqkDu/rDRVI_ZuzYdfjFD+D</eid>
+              <pitch>63</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>6+4m0X12WkF_z38rrupcoJJ</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>EK+Cbcyrn/_nK0rx8USiF</eid>
+              <pitch>68</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>uuGCsebl1XF_Z3BITYmxcaF</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>i5pOgdio4UP_EFTGAzCox7O</eid>
+              <Accidental>
+                <subtype>accidentalSharp</subtype>
+                <eid>XRKVdBFGT7M_+/1jLCGnjqK</eid>
+                </Accidental>
+              <pitch>70</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       <Measure>
@@ -10936,30 +11107,61 @@
             <eid>hOk+W0bNjZK_kvmcjAjUHVI</eid>
             <durationType>quarter</durationType>
             </Rest>
-          <Dynamic>
-            <subtype>mp</subtype>
-            <velocity>64</velocity>
-            <eid>IcGKPu+xUPG_AhRyCMJazPH</eid>
-            </Dynamic>
+          <Rest>
+            <eid>e0+Swspx/V_RKwvGjxHB3</eid>
+            <durationType>quarter</durationType>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <PlayTechAnnotation>
-            <playTechType>pizzicato</playTechType>
-            <eid>bvKPMQkDExK_JOIBBLesSiI</eid>
-            <text>pizz.</text>
+            <eid>PFeV/tu1kiJ_2tCIKPq0ZiO</eid>
+            <text>Arco</text>
             </PlayTechAnnotation>
+          <Dynamic>
+            <subtype>p</subtype>
+            <velocity>49</velocity>
+            <eid>nn5hJtUXI8J_QaDawfKM6AK</eid>
+            </Dynamic>
           <Chord>
-            <eid>sz6NQepbUNN_5jeUrGcyCIF</eid>
-            <durationType>eighth</durationType>
+            <eid>ZiR6ZlI1qHM_H1kfrcv5c9N</eid>
+            <durationType>whole</durationType>
             <Note>
-              <eid>vXSWi7bkyUD_nawgNjOiz1M</eid>
-              <pitch>61</pitch>
-              <tpc>21</tpc>
+              <eid>I/9JSrGw+SH_khQAaf0yJsC</eid>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>WCXeXg82sfG_LgsDT432duI</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>Et7z48RhMNJ_4CnBcTaT7sB</eid>
+              <pitch>51</pitch>
+              <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>KbiMAvt4+WD_IQGwb+FQLHG</eid>
-            <durationType>eighth</durationType>
+            <eid>9oQSAtXz75E_++PtaEaHoBG</eid>
+            <durationType>half</durationType>
             <Note>
-              <eid>a0PhEDk/W9D_qQxjhqKNixH</eid>
+              <eid>4C6JAl7qtBD_gjMwC3EpLqN</eid>
+              <Spanner type="Tie">
+                <Tie>
+                  <eid>6IZP/1qO7nC_+HbR5GmObML</eid>
+                  </Tie>
+                <next>
+                  <location>
+                    <measures>1</measures>
+                    <fractions>-1/2</fractions>
+                    </location>
+                  </next>
+                </Spanner>
               <pitch>56</pitch>
               <tpc>22</tpc>
               </Note>
@@ -10969,137 +11171,22 @@
       <Measure>
         <voice>
           <Chord>
-            <eid>uXrI2OzV1zC_e2cXaE/NUmK</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>v9OyTJgdd4_GqV8gxnCiKP</eid>
-              <pitch>68</pitch>
-              <tpc>22</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>G738cRtzO2D_LdEZ/Wvu+CM</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>33lVTBjmHfO_M8tOISX3V7K</eid>
-              <pitch>64</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>5QGEw0BAheD_qZ3Ax1Yoo4P</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>EF6paPnlLVD_rs5qW34P5LI</eid>
-              <pitch>68</pitch>
-              <tpc>22</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>6Ulr5U53WxE_pNhPonRwrtI</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>LjLjTTYNb9F_4gtjbB1F6rI</eid>
-              <pitch>64</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>pHY7CVAq4zP_dpJJiZ/+QLI</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>KlgQSThOkPH_3nvuDSjJr/D</eid>
-              <pitch>68</pitch>
-              <tpc>22</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>Xz5Y3RampbH_drITDEOGIpO</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>vW5pRoMNp/_+DgwAzXHlzN</eid>
-              <pitch>64</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>+2Vz5JCCOJK_WFcpJuFeRcI</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>725Pp7u7AXI_oX55KKUC4LE</eid>
-              <pitch>64</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>dq8DwhjU9NN_NAGVzJYxQOI</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>gdJCQrB+inK_V1zvIgDa8jN</eid>
-              <pitch>66</pitch>
-              <tpc>20</tpc>
-              </Note>
-            </Chord>
-          </voice>
-        </Measure>
-      <Measure>
-        <voice>
-          <Chord>
-            <eid>TH5G4kDs7aD_h6MEeAp38tO</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>hYMiWZaOfoG_0ObxGOEryKP</eid>
-              <pitch>63</pitch>
-              <tpc>23</tpc>
-              </Note>
-            </Chord>
-          <Rest>
-            <eid>21oEA4YhjoE_pOTnUD1TGTJ</eid>
-            <durationType>quarter</durationType>
-            </Rest>
-          <Rest>
-            <eid>dHPbr4QpSxB_k/1W93b+5aO</eid>
-            <durationType>eighth</durationType>
-            </Rest>
-          <Chord>
-            <eid>5bgHdulZrc_P3PaMOpPI6D</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>wGiNmlyUJiF_g1YX9Nn/XOE</eid>
-              <pitch>63</pitch>
-              <tpc>23</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>ajENh4VWaFK_5feYKsRPwSN</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>vRv1qPRBDcE_VSDgtvp/1r</eid>
-              <pitch>68</pitch>
-              <tpc>22</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>+/2Q22ktRjM_dLqeD/AQl/P</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>TqmjIK7rjZF_sBizgaQZc3E</eid>
-              <Accidental>
-                <subtype>accidentalSharp</subtype>
-                <eid>u0/+olOoqPH_bYeh/OUVyxM</eid>
-                </Accidental>
-              <pitch>70</pitch>
-              <tpc>24</tpc>
-              </Note>
-            </Chord>
-          </voice>
-        </Measure>
-      <Measure>
-        <voice>
-          <Rest>
-            <eid>3z00FgTUvVI_fL1ukSYJFPN</eid>
+            <eid>voy9ts9JaoN_jijwyr8S9FH</eid>
             <durationType>half</durationType>
-            </Rest>
+            <Note>
+              <eid>iFsSYS0YHyJ_2mabvCMQhu</eid>
+              <Spanner type="Tie">
+                <prev>
+                  <location>
+                    <measures>-1</measures>
+                    <fractions>1/2</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
+              <pitch>56</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
           <PlayTechAnnotation>
             <eid>xE+OtOOWArP_DXKLTvqzckP</eid>
             <text>arco</text>
@@ -13773,6 +13860,26 @@
         <voice>
           <Rest>
             <eid>1AfTGCYrZmM_uVo/hGsTq2K</eid>
+            <durationType>quarter</durationType>
+            </Rest>
+          <Rest>
+            <eid>axE1V3txJkP_elt5tHidYCN</eid>
+            <durationType>quarter</durationType>
+            </Rest>
+          <Rest>
+            <eid>ajVZMD6iCZN_FXuB7uVCKn</eid>
+            <durationType>quarter</durationType>
+            </Rest>
+          <Rest>
+            <eid>fqpE02UzkKC_Gv4bhBXrF7D</eid>
+            <durationType>quarter</durationType>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>CILLzG5D0vI_SRZfiBOiCPP</eid>
             <durationType>measure</durationType>
             <duration>4/4</duration>
             </Rest>
@@ -13781,16 +13888,7 @@
       <Measure>
         <voice>
           <Rest>
-            <eid>N8mKerVDOjF_0Shfm2FfFOG</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </voice>
-        </Measure>
-      <Measure>
-        <voice>
-          <Rest>
-            <eid>MYOe2/nMXCB_abcgWlv231K</eid>
+            <eid>Wg8RYkLiMaH_T+IjXLcAVUD</eid>
             <durationType>measure</durationType>
             <duration>4/4</duration>
             </Rest>
@@ -14543,10 +14641,19 @@
         </Measure>
       <Measure>
         <voice>
+          <Chord>
+            <eid>5XjZX/7p8wG_J1+5UNN49vG</eid>
+            <dots>1</dots>
+            <durationType>half</durationType>
+            <Note>
+              <eid>GyX1cV8NigK_6oJCk1fXD4B</eid>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
           <Rest>
-            <eid>O6FtF5aHRlJ_bYs1p76dmPK</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <eid>dhR6sNu0YRK_j7AqXksft3B</eid>
+            <durationType>quarter</durationType>
             </Rest>
           </voice>
         </Measure>
@@ -14557,8 +14664,8 @@
             <durationType>half</durationType>
             <Note>
               <eid>qMktPslYCQG_2TxwClRt9RF</eid>
-              <pitch>47</pitch>
-              <tpc>19</tpc>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
               </Note>
             </Chord>
           <Chord>
@@ -14592,42 +14699,10 @@
         </Measure>
       <Measure>
         <voice>
-          <Chord>
-            <eid>gGGb3/cV1WI_cwrIy4jnNfC</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>ZszT2fKy/BM_mBf7xTBYacC</eid>
-              <pitch>52</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>IXDUnw9/7DP_0x1EUL3SmHC</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>Hr0fWtR8/eK_Hp6dagj6/0C</eid>
-              <pitch>52</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>kgDd1cwzWwG_eqg+P6g5HFF</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>IQVj+rhBiGP_z+roQexkcgO</eid>
-              <pitch>52</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>c5o/4TdMuRB_tNKdgMyK2YJ</eid>
-            <durationType>quarter</durationType>
-            <Note>
-              <eid>nbNt3toFwkF_xDYfDMZ9xmG</eid>
-              <pitch>52</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
+          <Rest>
+            <eid>c8RYiP8k/RF_d1/fGX03cRL</eid>
+            <durationType>whole</durationType>
+            </Rest>
           </voice>
         </Measure>
       <Measure>
@@ -14637,6 +14712,11 @@
             <eid>06pUHcSxvLD_jgtEcPA8NrH</eid>
             <text>pizz.</text>
             </PlayTechAnnotation>
+          <Dynamic>
+            <subtype>mf</subtype>
+            <velocity>80</velocity>
+            <eid>iV+pJE4pn2O_2tpKviZGm1P</eid>
+            </Dynamic>
           <Chord>
             <eid>G6jh86R1tCD_KS+x1AoyC7M</eid>
             <durationType>eighth</durationType>
@@ -14769,7 +14849,7 @@
             <text>Arco</text>
             </PlayTechAnnotation>
           <Dynamic>
-            <subtype>mf</subtype>
+            <subtype>mp</subtype>
             <velocity>80</velocity>
             <eid>WQymagoVxhF_YeEI0XgmzHF</eid>
             </Dynamic>
@@ -14917,26 +14997,58 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <eid>/xAc+r28bTJ_WH6TiE46dyK</eid>
-            <durationType>quarter</durationType>
-            </Rest>
-          <Rest>
-            <eid>xqAB57YuO9L_SEJNRY69hkD</eid>
-            <durationType>quarter</durationType>
-            </Rest>
-          <Rest>
-            <eid>lslBCzjMTmM_iBB+lq3/ExD</eid>
+          <Chord>
+            <eid>6j74ZKIdCIH_HsrTDzENlFE</eid>
             <durationType>half</durationType>
-            </Rest>
+            <Note>
+              <eid>R2nYl5d7mkE_wxYTx9v+DyI</eid>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>v3oZ2+CcELB_ACZdMaHr+fF</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>gDNpR54SCDJ_MyCplqodzZP</eid>
+              <pitch>56</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       <Measure>
         <voice>
+          <Spanner type="HairPin">
+            <HairPin>
+              <subtype>1</subtype>
+              <eid>qDzunD+cF8G_AcHOE/B8SwH</eid>
+              </HairPin>
+            <next>
+              <location>
+                <fractions>1/2</fractions>
+                </location>
+              </next>
+            </Spanner>
+          <Chord>
+            <eid>nTaNXIjfFBJ_GYDhR6e1DYC</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>Aw0IQpH8dgG_GcsIbQxAo1N</eid>
+              <pitch>49</pitch>
+              <tpc>21</tpc>
+              </Note>
+            </Chord>
+          <Spanner type="HairPin">
+            <prev>
+              <location>
+                <fractions>-1/2</fractions>
+                </location>
+              </prev>
+            </Spanner>
           <Rest>
-            <eid>hs9AoxwHD5_tpUiLrpvwLJ</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <eid>16vdX8s+WEN_eVBwBDw4z+J</eid>
+            <durationType>half</durationType>
             </Rest>
           </voice>
         </Measure>
@@ -15142,6 +15254,11 @@
             <eid>Xtl0Rtz3ieL_vcviaG2Vyf</eid>
             <concertKey>5</concertKey>
             </KeySig>
+          <Dynamic>
+            <subtype>f</subtype>
+            <velocity>96</velocity>
+            <eid>MUnmrQYcfEC_9ZWh3ImQv2H</eid>
+            </Dynamic>
           <Chord>
             <eid>p4C0GVYckt_FlTtBTuI6tG</eid>
             <durationType>eighth</durationType>
@@ -15689,20 +15806,55 @@
       <Measure>
         <voice>
           <Chord>
-            <eid>2Y7kWv5gOTD_AQTioPN9UFM</eid>
+            <eid>CSOzOW5ot+J_IMzQXQ7sJ8K</eid>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>brnjG7bbkoK_PnKOKuhTHwF</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
-              <eid>MtPOFCkO+WO_Y+b7ofNEDVP</eid>
+              <eid>lmHl4ArQgV_RxGp4OaI02E</eid>
               <pitch>51</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>64CAWLTz3JI_HVvKidXJN0J</eid>
+            <eid>oobym3cbEWC_5iQwPR5mnx</eid>
+            <durationType>16th</durationType>
+            <Note>
+              <eid>2xI5sT9C77P_fW48U28AJhC</eid>
+              <pitch>59</pitch>
+              <tpc>19</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>g/38HZet0wJ_ijk7OEK3jC</eid>
             <durationType>16th</durationType>
             <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
+            <Note>
+              <eid>vlLnxQWETTK_uXAqVkQLnxG</eid>
+              <pitch>58</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>0rDly2+CBrB_ybduMP7zLZD</eid>
+            <durationType>eighth</durationType>
+            <Spanner type="Slur">
               <Slur>
-                <eid>cRxgdp8bZcO_hKitv3pB3TG</eid>
+                <eid>zNkbZ+E6UJM_yP+iJI8l8OI</eid>
                 </Slur>
               <next>
                 <location>
@@ -15711,22 +15863,13 @@
                 </next>
               </Spanner>
             <Note>
-              <eid>uljkLitRouJ_0OSidenKOyP</eid>
+              <eid>Zbd05eM+TfG_KvWMjPEeagI</eid>
               <pitch>59</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>JjDxDo8YNaH_do88nneMPoG</eid>
-            <durationType>16th</durationType>
-            <Note>
-              <eid>UJniDyzSj/N_sCzMDBymzWH</eid>
-              <pitch>58</pitch>
-              <tpc>24</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>0jukLQy31o_oZIXk2oVdCJ</eid>
+            <eid>KRXo3Rn0BVH_DH8hJMb7gcN</eid>
             <durationType>eighth</durationType>
             <Spanner type="Slur">
               <prev>
@@ -15736,26 +15879,17 @@
                 </prev>
               </Spanner>
             <Note>
-              <eid>B3dWF0S8BZM_ABtSx3Gd3OJ</eid>
-              <pitch>59</pitch>
-              <tpc>19</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>0AmPILyB9jD_/QTBf+wgyGI</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>NMCwYODqI8F_b2hSahkiiNK</eid>
+              <eid>JPaI5bhtYUP_7zgs5ZA2rGE</eid>
               <pitch>51</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>HCpOzJYksTL_0jN37xQ03zN</eid>
+            <eid>MCY6wb2TJ8C_XHZWsYRtQ+K</eid>
             <durationType>16th</durationType>
             <Spanner type="Slur">
               <Slur>
-                <eid>EmAoMzHccXN_fpMa4jsJEJP</eid>
+                <eid>U9tOJc6vlJK_DUYAf7I14PD</eid>
                 </Slur>
               <next>
                 <location>
@@ -15764,23 +15898,23 @@
                 </next>
               </Spanner>
             <Note>
-              <eid>BwND8qAAuYM_jDTgObz5FQD</eid>
+              <eid>4a1edSIFg3E_kMZigToDzsC</eid>
               <pitch>59</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>SfJIqtUtZu_eTAC8yNUmsB</eid>
+            <eid>8TqUs+WeChN_9m0sazyFEjI</eid>
             <durationType>16th</durationType>
             <Note>
-              <eid>k5EbRY2C2wE_EDykOKdADIL</eid>
+              <eid>S8v3RJAT74M_/T9LDUyWVKD</eid>
               <pitch>58</pitch>
               <tpc>24</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>AQz5D6skmMO_jZCks0SDyBB</eid>
-            <durationType>eighth</durationType>
+            <eid>mMBFRpTfuuP_tuIWi/3ur2B</eid>
+            <durationType>quarter</durationType>
             <Spanner type="Slur">
               <prev>
                 <location>
@@ -15789,25 +15923,42 @@
                 </prev>
               </Spanner>
             <Note>
-              <eid>m+gqB8v4XmG_ahpdDyeChqO</eid>
+              <eid>D54md93pTLN_DNb9YvOLu9C</eid>
               <pitch>59</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>Lq33Kw8XUtN_9Tu1WZsZW5E</eid>
-            <durationType>eighth</durationType>
+            <eid>moRPb/bI7WH_lZ/Q73qVFhK</eid>
+            <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>yjd35tLL6sK_89cy/ImbWwJ</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>1/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
-              <eid>xJ3wTaCpOED_/TTYHF2tXG</eid>
+              <eid>IUsmCe6lQRH_gKXm/N1dhbK</eid>
               <pitch>51</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>pQyv7G0z85F_CYU3Q5Gtr4C</eid>
-            <durationType>eighth</durationType>
+            <eid>ts7Um0+kh1N_K2KsbNeohlF</eid>
+            <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-1/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
-              <eid>EBTbkp781+B_jTJWSAg0qtG</eid>
+              <eid>4OmMZCUvqKH_PKk8jfe3sAH</eid>
               <pitch>52</pitch>
               <tpc>18</tpc>
               </Note>
@@ -15817,20 +15968,55 @@
       <Measure>
         <voice>
           <Chord>
-            <eid>5AaWk2zy83E_0mzSDIHzeFI</eid>
+            <eid>EB88QYyx7AD_SW9vWqj3vWK</eid>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>XBlVQcl7SOK_UeJsiTgfmu</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
-              <eid>37dGTyl+kXE_lZiUUNE3oPN</eid>
+              <eid>hSqwYBURiwI_x4bDO1LrhuF</eid>
               <pitch>54</pitch>
               <tpc>20</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>XcT9q4CqvRO_JuHFUEH9aTP</eid>
+            <eid>cDzf6UwaFuE_ok9WtwrjCJP</eid>
+            <durationType>16th</durationType>
+            <Note>
+              <eid>Jo0+ev3sZRN_PuD7SzB2onO</eid>
+              <pitch>63</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>FQ7+yX2CLOO_xOFmYdY4IKC</eid>
             <durationType>16th</durationType>
             <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
+            <Note>
+              <eid>ymuFcK6xXNG_AR0xRWnwGmL</eid>
+              <pitch>61</pitch>
+              <tpc>21</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>iqPdKvhWq2C_pnzKzUNFTa</eid>
+            <durationType>eighth</durationType>
+            <Spanner type="Slur">
               <Slur>
-                <eid>FxhXtw5xsCF_bz2ULwhTanD</eid>
+                <eid>R6onhemigxO_pGH6qyLFzUC</eid>
                 </Slur>
               <next>
                 <location>
@@ -15839,22 +16025,13 @@
                 </next>
               </Spanner>
             <Note>
-              <eid>XOUT/u5sWME_/6bSMt2Su+H</eid>
+              <eid>lQiV6Y0mU7B_4NUg5XhLkUG</eid>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>kiaPSb0PS3_Q3e5X7gPfPJ</eid>
-            <durationType>16th</durationType>
-            <Note>
-              <eid>Y0w44nl5hsK_3ABDMowJT1K</eid>
-              <pitch>61</pitch>
-              <tpc>21</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>TI1BUuOsCJH_xkxlAFRKTK</eid>
+            <eid>EglEn2uXg5B_Jvsl+hKztfG</eid>
             <durationType>eighth</durationType>
             <Spanner type="Slur">
               <prev>
@@ -15864,26 +16041,17 @@
                 </prev>
               </Spanner>
             <Note>
-              <eid>eeXJb+ms3F_K+KEHEAbA5P</eid>
-              <pitch>63</pitch>
-              <tpc>23</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>4O1vTWO/1KD_4+aQ6YnGPjJ</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>6iqZykqlisG_blE7PIfH1LJ</eid>
+              <eid>ROBL1NYxhVG_WxFcC6AvuqM</eid>
               <pitch>54</pitch>
               <tpc>20</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>3dlakIzhGR_6acUPxNtKKL</eid>
+            <eid>CEoEklN2MNG_H6CbAWIOEzF</eid>
             <durationType>16th</durationType>
             <Spanner type="Slur">
               <Slur>
-                <eid>RJweAcOXIBD_0CIWi+PZTpG</eid>
+                <eid>3g9L7f2eW8F_aZB7yrOVzrH</eid>
                 </Slur>
               <next>
                 <location>
@@ -15892,23 +16060,23 @@
                 </next>
               </Spanner>
             <Note>
-              <eid>XVQW2FYM1+N_RZ1kxo2JzLI</eid>
+              <eid>JFLye7bCjzE_7P7GyH/2+aJ</eid>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>HFD4AMhzITN_sBuxug3wNAF</eid>
+            <eid>j57RGbxlcjD_TjC/PKJKhJD</eid>
             <durationType>16th</durationType>
             <Note>
-              <eid>pfYMo+oCooM_p22ROJ/M0/M</eid>
+              <eid>+QXKoMseLLH_Nhp48p7BEeC</eid>
               <pitch>61</pitch>
               <tpc>21</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>0GQNKHlXbkF_2ifY3ijcTWF</eid>
-            <durationType>eighth</durationType>
+            <eid>VYHhSgVQ6TN_OW/FyHpWXj</eid>
+            <durationType>quarter</durationType>
             <Spanner type="Slur">
               <prev>
                 <location>
@@ -15917,234 +16085,339 @@
                 </prev>
               </Spanner>
             <Note>
-              <eid>SKMsQiIzrKG_Kp0TitHbHsI</eid>
+              <eid>6e+yhOXv6FC_I7lt1hGxHuB</eid>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>knR7DI8tOrN_d3eTHPFXwgI</eid>
+            <eid>sBHj//uKJn_0E6JJtsBsVH</eid>
             <durationType>eighth</durationType>
             <Note>
-              <eid>iS7uHPVRdhM_AjvtmNST+/G</eid>
+              <eid>FXjZZeD64OI_qXA28eWZKsD</eid>
               <pitch>54</pitch>
               <tpc>20</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>Oe82ma2NF/P_QDpBIwvMyBE</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>Nc/jL23aR8B_7EQWsw0w2RP</eid>
-              <pitch>56</pitch>
-              <tpc>22</tpc>
               </Note>
             </Chord>
           </voice>
         </Measure>
       <Measure>
         <voice>
-          <Dynamic>
-            <subtype>ff</subtype>
-            <velocity>112</velocity>
-            <eid>af8zFb6kXYC_nNKaoj44iwE</eid>
-            </Dynamic>
           <Chord>
-            <eid>pcerooJF1FP_47mVrKMBhfD</eid>
+            <eid>H90XcBrGV4K_XTDGVnMUyc</eid>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>1OadDwCgEIM_0jwuQPfPsvC</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
-              <eid>KUWE8webtfG_kdv1GfqrSKD</eid>
+              <eid>910GLsWLs3E_VHx66gUtZCF</eid>
               <pitch>58</pitch>
               <tpc>24</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>oPX6t3NIzpE_sjcZieGabo</eid>
+            <eid>TNdz7UC8AmO_DkliMnIDISK</eid>
             <durationType>16th</durationType>
             <Note>
-              <eid>9Uf89K7VhrO_GooZpfiFbsD</eid>
+              <eid>Qn0C3akxolO_PC3JTsi45zI</eid>
               <pitch>61</pitch>
               <tpc>21</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>ZMocWU1dJTF_3HXF6B8hGWC</eid>
+            <eid>5bw37KixmkP_aYYd3OKFNtE</eid>
             <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
-              <eid>YNblGKTs/BL_tq9blfjFoSH</eid>
+              <eid>ALUqC1epOoP_XAnlCz+KC5F</eid>
               <pitch>59</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>/WUutEtTROI_7fyWiGX1IsP</eid>
+            <eid>LprpzW3qrlK_/5WztLNSUpB</eid>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>Km3C86jDPmL_uR3FqHgY8AE</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>1/8</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
-              <eid>6XOsEhtvTOM_/arUNUgFQpK</eid>
+              <eid>BLbmcCp/4WN_5FRLanKTeKJ</eid>
               <pitch>61</pitch>
               <tpc>21</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>D7HpaK+whe_wUxNRetAbvM</eid>
+            <eid>1xlyuvlDcvF_54aAt5vQ82P</eid>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-1/8</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
-              <eid>N1nz552y0wJ_C1T99Ng8/eC</eid>
+              <eid>fl3/HPIWDBJ_aGRzjl0DduF</eid>
               <pitch>58</pitch>
               <tpc>24</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>IW1eUktgBaI_i5s46f9PJpP</eid>
+            <eid>fuIOC4bipQK_6x61tmWUkRG</eid>
             <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>nSQj8XkqFlO_Wz4snJkAvo</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>1/8</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
-              <eid>HHdVV5wONYD_SJU4LCBhL7N</eid>
+              <eid>b1MS6CUVM+M_UfZL2yS6fRH</eid>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>CFkCHtiAw0F_ct9YrStLjjJ</eid>
+            <eid>Fr3ORI7k6FE_+i/NQ6ltBfD</eid>
             <durationType>16th</durationType>
             <Note>
-              <eid>nGE20HuRwgN_IHMkjdlXTtM</eid>
+              <eid>owaWaUke2UH_i9KUIWNb/1H</eid>
               <pitch>61</pitch>
               <tpc>21</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>AusY8mmX0wB_jA0uT5HvT1</eid>
+            <eid>iiEZ4JwomoB_iBwJGIKtMuP</eid>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-1/8</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
-              <eid>gO/wwmsPANL_GCqACeX/PHM</eid>
+              <eid>YFfx4f55wwG_2cp3Qn/HhsM</eid>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>LeFTnI8XlXP_T/qUHZjr+JO</eid>
+            <eid>quqmSksWi6D_rEuCLIZYMWL</eid>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>TunqOvaz6UN_31+88m1On0J</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
-              <eid>EJ8Yuo4TCWO_4c8ZHR5SAeP</eid>
+              <eid>QivOY7rpX0J_GR6ZltnDUwJ</eid>
               <pitch>58</pitch>
               <tpc>24</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>L1D8GibmuhP_cQRRzW5RdmC</eid>
+            <eid>9V9VRvESOaE_jNppuFllbSH</eid>
             <durationType>16th</durationType>
             <Note>
-              <eid>aLJg1XmfcMK_KoH0jXK7ipC</eid>
-              <Accidental>
-                <subtype>accidentalSharp</subtype>
-                <eid>dRcmVBmSL7P_y/X94y1jhJK</eid>
-                </Accidental>
-              <pitch>65</pitch>
-              <tpc>25</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>J+1B4zKvTmO_HtT4vJfFsLM</eid>
-            <durationType>16th</durationType>
-            <Note>
-              <eid>6iojr+5+FwH_nW07eY/E+YP</eid>
-              <pitch>63</pitch>
-              <tpc>23</tpc>
-              </Note>
-            </Chord>
-          </voice>
-        </Measure>
-      <Measure>
-        <voice>
-          <Chord>
-            <eid>uOnr6iB+1jE_08O+6lLc5CC</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>r7x6Ufg/8+G_YIBLozNEA/H</eid>
-              <Accidental>
-                <subtype>accidentalSharp</subtype>
-                <eid>d5Qs/S9Zk4I_1+G1pS+F4jN</eid>
-                </Accidental>
-              <pitch>65</pitch>
-              <tpc>25</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>Vp8po7Xkl6K_tCdNYT0VohC</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>iiJKh4IL5G_1PAXWvvAtTC</eid>
-              <pitch>58</pitch>
-              <tpc>24</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>azqKqt1SfUH_jdG0tD4Rb6J</eid>
-            <durationType>16th</durationType>
-            <Note>
-              <eid>GW/Dfc8y1lB_ITYwMjZBj8B</eid>
+              <eid>0pwStyfx13J_V25fcWxxDDJ</eid>
               <Accidental>
                 <subtype>accidentalNatural</subtype>
-                <eid>P4h8yx3Ov3L_8cQqhakkL8M</eid>
-                </Accidental>
-              <pitch>67</pitch>
-              <tpc>15</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>cwte9kFAIlK_ekCKOF4oUaO</eid>
-            <durationType>16th</durationType>
-            <Note>
-              <eid>JrpTxvSY2iD_qCk+UXKRmcO</eid>
-              <Accidental>
-                <subtype>accidentalNatural</subtype>
-                <eid>9DI3VNycFCD_wcPl+LEWeBJ</eid>
+                <eid>ooYb5k+kHCH_3ESu2mPJEUL</eid>
                 </Accidental>
               <pitch>65</pitch>
               <tpc>13</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>sA3pMTa2KQB_BMr/KompqPM</eid>
-            <durationType>eighth</durationType>
+            <eid>3+rvxDY6DtG_J+332NZ8hdP</eid>
+            <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
-              <eid>zqBpCG07mtB_FzZ6U3ymNOO</eid>
+              <eid>CIrCruEwmXF_98ox7s7KBhO</eid>
+              <pitch>63</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>puVSFcsXYPL_+C191tKC8wF</eid>
+            <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>nWOcaiC26DI_q9glOZKC6UP</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>1/8</fractions>
+                  </location>
+                </next>
+              </Spanner>
+            <Note>
+              <eid>l2DaFNQDDfL_dVIAiJM//PP</eid>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                <eid>e49F6cxGF3H_Ho+lkFIfwFO</eid>
+                </Accidental>
+              <pitch>65</pitch>
+              <tpc>13</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>iCQoBHW6p4G_C04b88B7OtL</eid>
+            <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-1/8</fractions>
+                  </location>
+                </prev>
+              </Spanner>
+            <Note>
+              <eid>7kCdur8o1qP_5HUYWCBPTfK</eid>
+              <pitch>58</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>7BwE8pnclzB_RpWhxLI69gK</eid>
+            <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>yI0OJ/dkPyN_Lnig6vyX2UF</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>1/8</fractions>
+                  </location>
+                </next>
+              </Spanner>
+            <Note>
+              <eid>hFsVcWPlRlB_AQHDff+7unF</eid>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                <eid>KcbvMtA0ufE_wkt8J4dtTCE</eid>
+                </Accidental>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>LjB+SDcGB4N_bJ8kgCIvLHN</eid>
+            <eid>W77wjZW+TcJ_abj2DdcS3RH</eid>
+            <durationType>16th</durationType>
+            <Note>
+              <eid>++RunS0Up8G_mrlpVHdW4rN</eid>
+              <pitch>65</pitch>
+              <tpc>13</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>V4NEZrO6OCD_MVmVumtzc1L</eid>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-1/8</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
-              <eid>DabfvQPoAsJ_wL8xP6rUd1M</eid>
+              <eid>DFd58xBtFKH_GxD66YNcNOH</eid>
+              <pitch>67</pitch>
+              <tpc>15</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>afo+u30y5LI_pWAp4Hl0AJJ</eid>
+            <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <eid>y+0+TCo4LHG_ZuifeLHGstE</eid>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
+            <Note>
+              <eid>pe+PEwDFfXP_UhQfMhplI8C</eid>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>FGS6CjFtwvH_g1fe4P7Gn4G</eid>
+            <eid>dPiuf5lqQyD_zWUaj19D7NF</eid>
             <durationType>16th</durationType>
             <Note>
-              <eid>q0Bk07ePBuD_dfNTS9oEYZ</eid>
+              <eid>MSqiXy4wB1N_svXIs0pZ0ZI</eid>
               <pitch>63</pitch>
               <tpc>23</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>O9Od4/reslE_xZKG08x7byF</eid>
+            <eid>PBLsaesqAvF_TZ3z1fz1LRM</eid>
             <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
-              <eid>/JJX2KoBHtD_eAkdFrGBevF</eid>
+              <eid>d4Y+sv8SuJJ_jhlDyFMM4PG</eid>
+              <Accidental>
+                <subtype>accidentalSharp</subtype>
+                <eid>Yg1/FWVx0AG_M+ITIX1HKz</eid>
+                </Accidental>
               <pitch>65</pitch>
               <tpc>25</tpc>
               </Note>
             </Chord>
           <Chord>
-            <eid>6dvV8xaifmM_ePhyQ171EhP</eid>
+            <eid>sBPQ6LprrkK_JtfPkXgwPyJ</eid>
             <durationType>eighth</durationType>
             <Note>
-              <eid>81DSNTr7wXF_oCg/+BJT8y</eid>
+              <eid>fElad3pTzuE_rI3TQ7MLKzD</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
               </Note>
@@ -17347,6 +17620,11 @@
             <eid>3h7nSdZPBx_Cq9md0aruOM</eid>
             <concertKey>5</concertKey>
             </KeySig>
+          <Dynamic>
+            <subtype>f</subtype>
+            <velocity>96</velocity>
+            <eid>h7tRn3LBcD_5sJHTXDFBUM</eid>
+            </Dynamic>
           <Spanner type="HairPin">
             <prev>
               <location>
@@ -17367,6 +17645,10 @@
           <Chord>
             <eid>BOK0CXoqjvP_I5rstkgRR4C</eid>
             <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>WBUXt01NsrH_LPM4MEDFNrG</eid>
+              </Articulation>
             <Note>
               <eid>1Rzo/MtDhrI_9Ms1ZFTpURC</eid>
               <pitch>46</pitch>
@@ -17376,6 +17658,10 @@
           <Chord>
             <eid>Aa5VtqZQXvO_XsPw52++d5P</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>xAVmL9egmkP_ziIfE44OiQF</eid>
+              </Articulation>
             <Note>
               <eid>Q9j9FZQ6eb_UttujIA7SHM</eid>
               <pitch>46</pitch>
@@ -17385,6 +17671,10 @@
           <Chord>
             <eid>g9j9XOnrk5I_2FUDQzTW3sF</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>6uFqyB6/N5J_xv/IAMTyORF</eid>
+              </Articulation>
             <Note>
               <eid>yTHTN7l+CHP_dYmbp/vS8yG</eid>
               <pitch>46</pitch>
@@ -17403,6 +17693,10 @@
           <Chord>
             <eid>au/TayV+Z8B_hr1WbIM8ahE</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>MF4Bk+AmfxD_+/8JtI/hiRH</eid>
+              </Articulation>
             <Note>
               <eid>oMKAcWSNS+I_xEYOqMreJFG</eid>
               <pitch>46</pitch>
@@ -17412,6 +17706,10 @@
           <Chord>
             <eid>KzkH/EP9U4M_fyQI5YFY1eG</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>P1S5/2sdRzN_CbDhc7xHu9K</eid>
+              </Articulation>
             <Note>
               <eid>k927zuY6TQP_VJxug0ykp9</eid>
               <pitch>46</pitch>
@@ -17435,6 +17733,10 @@
           <Chord>
             <eid>FSxKNBKKeHG_Ncb+JKobGPM</eid>
             <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>H0NKdPWatrC_jy3Tebqig7M</eid>
+              </Articulation>
             <Note>
               <eid>SKbZz+z9e+K_BREqZTLgvN</eid>
               <pitch>46</pitch>
@@ -17444,6 +17746,10 @@
           <Chord>
             <eid>1API3GZg4p_L1GlXHop2nI</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>Pb5vlK1h3YB_Xcz9Y8M6S5P</eid>
+              </Articulation>
             <Note>
               <eid>aFHNmZxJUuN_IGQUsiu+R1C</eid>
               <pitch>46</pitch>
@@ -17453,6 +17759,10 @@
           <Chord>
             <eid>fohVkbydD9I_A7UJbsBY7qL</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>oG9qPi/zMjE_km8FFYcWjfB</eid>
+              </Articulation>
             <Note>
               <eid>h0qTR215ZEB_heyWvvV/1sG</eid>
               <pitch>46</pitch>
@@ -17471,6 +17781,10 @@
           <Chord>
             <eid>EsvU2UQ8sTN_Zx+UDFzrA6B</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>dj17QgxsIdI_1K2OHpgoYkL</eid>
+              </Articulation>
             <Note>
               <eid>YG6dLFhJkkF_LZsiQp2eiTJ</eid>
               <pitch>46</pitch>
@@ -17480,6 +17794,10 @@
           <Chord>
             <eid>9b3SqK6x3gK_tSBMjNvrsLP</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>dID8SOE2ZsK_tUD9fTPa3cB</eid>
+              </Articulation>
             <Note>
               <eid>NxQdvEvhP8D_BP2oJQtDbZI</eid>
               <pitch>46</pitch>
@@ -17503,6 +17821,10 @@
           <Chord>
             <eid>aZfAWFHU6PB_xuNN/ZfYWuB</eid>
             <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>lEAruDOnT0L_ebHzxDv1PBL</eid>
+              </Articulation>
             <Note>
               <eid>qRc+O79/meI_qBWH+mfIaqN</eid>
               <pitch>46</pitch>
@@ -17512,6 +17834,10 @@
           <Chord>
             <eid>8S99mpEoYcO_AX6m/5LzyFN</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>T9a/+zDPZLL_TtTWbdyYC4I</eid>
+              </Articulation>
             <Note>
               <eid>E/c6yfvoZbI_T40T0KGg2MF</eid>
               <pitch>46</pitch>
@@ -17521,6 +17847,10 @@
           <Chord>
             <eid>us7GdregaXG_OnSmwUcfniD</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>0q5gYgMq7zJ_OxibJzHt+RJ</eid>
+              </Articulation>
             <Note>
               <eid>rgVP8E/K5vF_5z/75NYGpCB</eid>
               <pitch>46</pitch>
@@ -17539,6 +17869,10 @@
           <Chord>
             <eid>ou8PfCo0CdI_9NwU5lRUayG</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>B57sMkgZ95N_FJlmFYCSkjD</eid>
+              </Articulation>
             <Note>
               <eid>4KFcO8dC/vJ_PvFEm5njD7P</eid>
               <pitch>46</pitch>
@@ -17548,6 +17882,10 @@
           <Chord>
             <eid>Ulw/v7MgTjF_VzPeM6Dry2O</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>3Sce6Qdg0qD_oXR/D6lJxiL</eid>
+              </Articulation>
             <Note>
               <eid>ejsL5QEsTyK_4kWbNMzF+QG</eid>
               <pitch>46</pitch>
@@ -17571,6 +17909,10 @@
           <Chord>
             <eid>v1xFGmi8fMN_iSqSicLsweF</eid>
             <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>kpOLBvcf+sJ_adqKOeqlWSK</eid>
+              </Articulation>
             <Note>
               <eid>HghND5znHUE_v9O+C+IxQPE</eid>
               <pitch>46</pitch>
@@ -17580,6 +17922,10 @@
           <Chord>
             <eid>yvjdRawDNWG_loUcx0j6BEB</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>EpBXMiKrffM_jbH4ujm5gYH</eid>
+              </Articulation>
             <Note>
               <eid>UBeZ4jfMSlG_TFmCqk40QJD</eid>
               <pitch>46</pitch>
@@ -17589,6 +17935,10 @@
           <Chord>
             <eid>7Cxg2lG6oBI_oXCHd4tyz8E</eid>
             <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>wBZdFOPlGdD_vfsr4N0J2jJ</eid>
+              </Articulation>
             <Note>
               <eid>5HRDMx4RK2B_GBV5245vgQK</eid>
               <pitch>46</pitch>
@@ -17604,19 +17954,36 @@
               <tpc>24</tpc>
               </Note>
             </Chord>
+          <Rest>
+            <eid>7zvoR+MelQP_RZZjSfmE2OG</eid>
+            <durationType>16th</durationType>
+            </Rest>
           <Chord>
-            <eid>gIX+dCLjRvN_FTvXIEwz/YI</eid>
-            <durationType>eighth</durationType>
+            <eid>zeBVSpW/5QC_ogJuzYCtdYK</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articAccentBelow</subtype>
+              <eid>KAHRImAhLlE_cn218f3++Y</eid>
+              </Articulation>
             <Note>
-              <eid>cfNDc9y8WWN_16AEaDXl6aP</eid>
+              <eid>yC5sJ8Zfr+D_pJR39kAzeRF</eid>
               <pitch>46</pitch>
               <tpc>24</tpc>
               </Note>
             </Chord>
-          <Rest>
-            <eid>oMWLBRquKm_1EbsA5IFbEM</eid>
+          <Chord>
+            <eid>oMv5zxINQLF_qhgQJYhtgAJ</eid>
             <durationType>16th</durationType>
-            </Rest>
+            <Articulation>
+              <subtype>articAccentBelow</subtype>
+              <eid>gc6m0K863SM_1av4eqYNkXF</eid>
+              </Articulation>
+            <Note>
+              <eid>Twm58yD4zt_NWdkIjkdRkG</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
           <Chord>
             <eid>KtjvPAOLsON_opRjr6aDguG</eid>
             <durationType>16th</durationType>
@@ -17660,38 +18027,364 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <eid>5OMS9qtI37N_eqOoV/EpycL</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
+          <Chord>
+            <eid>ZhYHSXZILfM_3VVg+HQyy/N</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>xlma8EfMB+K_4rvQ152tvWN</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>UZOFPwi9HYO_MXinVEtBnPL</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>bS0Frb6UtkL_qVqCJhJ9hGL</eid>
+              </Articulation>
+            <Note>
+              <eid>/ONFe5rx7uH_0et/S0GQKTE</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>JlS4iQ7v7Q_MrZMWvYX+cD</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>7EkOlSW3/rI_AGfeB0PHY0D</eid>
+              </Articulation>
+            <Note>
+              <eid>0yHZtI8fcsG_DSVyaOFYX9E</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>rOFRDyQnXdD_4GHV3EfVRvO</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>9q+Qyks/IOG_Q9yVY/VfgWI</eid>
+              </Articulation>
+            <Note>
+              <eid>LqepcZ/hjCP_RIYaI/V94uL</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>6TiUS7zR2cL_4wDR16Js+1M</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>MR9Ry46sPBH_lxXMJBTPUUM</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>uZ7pFLko4BL_kMj7pLUm0nM</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>5B5xzLjSdIN_GklC69KgQQ</eid>
+              </Articulation>
+            <Note>
+              <eid>Vv6TqaXeABN_+8+jew6sLmL</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>+6drS0ou9xC_n9sRQh0h4GL</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>O/fvjAbKHcN_pr/cQ86GkUB</eid>
+              </Articulation>
+            <Note>
+              <eid>hWcYj3aBUyN_KSSJH0LNC6P</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <eid>QydJsQ8Li3J_MUZz6z8d+VP</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
+          <Chord>
+            <eid>cXC4AD+Dp2O_rf0RuSg1wEK</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>YQUGz0EZDCM_4dwXDauXoyB</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>wZ6MQXcaxqG_8SqPwww0AvK</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>PWHaPkTVyMI_qLKHGy4DAnH</eid>
+              </Articulation>
+            <Note>
+              <eid>jC75jqhfCUC_LhITW+asm0M</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>legtO8lD2/F_+8BggW6cevF</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>vbMWULgVZPO_y9PUK6UJqzI</eid>
+              </Articulation>
+            <Note>
+              <eid>qhs4BYYTau_0gu4FRcTNZC</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>fB4p9ccUZiP_mj09xhJ6WbI</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>pprJatranqK_CKzgQkmGTXG</eid>
+              </Articulation>
+            <Note>
+              <eid>fCpzgx0jOnO_fDUnBHqBlNE</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>ASpHxM/bG4J_d8lAyJyFYXL</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>ztOdkKRQMZB_DrT1L5Jg7z</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>Ad0TNH0UXJO_dNjcU9M61WM</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>7ta3kXLKtyO_+MZsKmvGCyH</eid>
+              </Articulation>
+            <Note>
+              <eid>sDZjbc4n4PP_eevy5pbKOXC</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>JCE39K18JsC_RgeZinLSenD</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>DpzSFdmaTNI_hcwH8bjDjCM</eid>
+              </Articulation>
+            <Note>
+              <eid>htILIj8SNmK_LO1s3IzoqaK</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <eid>7YbboDPNGGP_nPg31K6PAzI</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
+          <Chord>
+            <eid>fPpp9BBxhQN_hQJ7McmTWrI</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>w3spEDebQQP_TvOTK3NeKhD</eid>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                <eid>WKWBGn53dZG_TaWRj/t6GUJ</eid>
+                </Accidental>
+              <pitch>45</pitch>
+              <tpc>17</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>MiJETf/BqGP_dNcV0kdPznO</eid>
+            <durationType>16th</durationType>
+            <Note>
+              <eid>UcvEcmM+/OC_tUGm+aGKbdN</eid>
+              <pitch>45</pitch>
+              <tpc>17</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>gu8jQUnw/fE_bEmQ1lPz9OK</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>cEUAzuyNrWM_nTXliB9EVvC</eid>
+              </Articulation>
+            <Note>
+              <eid>D11bhO37RfO_W6Z2SJ5Zg6E</eid>
+              <pitch>45</pitch>
+              <tpc>17</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>SG98oP3+uXC_pTX62yVSxFD</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>MO4GS2aNbYG_17k/PYOqUC</eid>
+              </Articulation>
+            <Note>
+              <eid>tEtEi5oIQYP_iufr0DUHRJL</eid>
+              <pitch>45</pitch>
+              <tpc>17</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>aYx2Qs15FtD_fapuzW9GQlH</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>8ZdzxkXGKOB_bJxwij5DDEK</eid>
+              <Accidental>
+                <subtype>accidentalDoubleSharp</subtype>
+                <eid>opFK+6iEC8L_5lZTUCJB7ME</eid>
+                </Accidental>
+              <pitch>43</pitch>
+              <tpc>27</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>wLyPcdwfB9N_FurhTOFJApG</eid>
+            <durationType>16th</durationType>
+            <Note>
+              <eid>k+1BmRTuSGI_r9MjKy0ZD5K</eid>
+              <pitch>43</pitch>
+              <tpc>27</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>xJG/tYC41aC_XWz4frqbPR</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>Px+f8soOSKG_4YxP7KJPRkB</eid>
+              </Articulation>
+            <Note>
+              <eid>aVTVLGJUB8I_e8KHX88fRYD</eid>
+              <pitch>43</pitch>
+              <tpc>27</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>nckd0QzZWzC_udkvv/KahtG</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>s9Hf31x3ZYJ_992wqbpjhSE</eid>
+              </Articulation>
+            <Note>
+              <eid>j4HsfGXh1+H_/wicLUaAN2M</eid>
+              <pitch>43</pitch>
+              <tpc>27</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <eid>ZExtZGJKYJP_VnTGXcDy21E</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
+          <Chord>
+            <eid>8f8LSGIOMnK_zLLOVkxy1iH</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>zT4Jul6PIxP_a4wfMA4rErB</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>YXzXrhtD9lE_4+0wvAyKg8</eid>
+            <durationType>16th</durationType>
+            <Note>
+              <eid>KN7lzN9H0RO_DrDBRDMGZnK</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>5rlDnMBMgvF_fRSKYEKLiGD</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>tICggjDdl2J_flmz0Tp5ysI</eid>
+              </Articulation>
+            <Note>
+              <eid>U5kSPA64rqD_n35tg5vXXAE</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>Kpd3u5xT3DM_qGxOqDhuLOK</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>njL1DcQN9wL_sfbgBVAHu1J</eid>
+              </Articulation>
+            <Note>
+              <eid>p2WAJ0xnREO_i0hQNwa56RD</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>wmFgMf8ph3N_Uuqy7PViuRE</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>+1fkK9V8FKB_Ya9ZN5XXkOC</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>LZrQ84a3JKE_3PteZHwNrVJ</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>qhvPq3//83M_VoI5+Bl/c3J</eid>
+              </Articulation>
+            <Note>
+              <eid>8a4+rGnqw/C_M8zu5snL4gP</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>XNT8zfqaOf_/4CGnjsOeMK</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>DD2sTDJ5yNM_6mXhIQEXYaN</eid>
+              </Articulation>
+            <Note>
+              <eid>ylszTYFf3nF_OOBTk5GPb8F</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
           </voice>
         </Measure>
       <Measure>
@@ -17914,6 +18607,1807 @@
         <voice>
           <Rest>
             <eid>bdKTbHEKb+C_SQMxIpNOtAB</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      </Staff>
+    <Staff id="7">
+      <Measure>
+        <voice>
+          <KeySig>
+            <eid>Nbqb1zEnyXO_977TxxEHIXE</eid>
+            <concertKey>4</concertKey>
+            </KeySig>
+          <TimeSig>
+            <eid>24w8j8I3AoL_s2GRdAwsJ1N</eid>
+            <sigN>4</sigN>
+            <sigD>4</sigD>
+            </TimeSig>
+          <Rest>
+            <eid>+Cb4yyrx5vM_oUjspN8934F</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>+fUL1JHmzlE_Atu5agVJZBK</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>wp9aGh8mdIJ_/ru66thaPDO</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>o04F9UCRsYK_OOyFv41nwNH</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>xtNtIDPVHXN_UCE57iahnwJ</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>8RZmZqnSI8O_Nm2LBY+oEaI</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>h7MQhssK5zJ_03SUlLQQj9O</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>1KPKAGERa6K_SebrBI49bPC</eid>
+            <durationType>half</durationType>
+            </Rest>
+          <Chord>
+            <eid>W537QUQNyFL_VbqI9/swufG</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>d2AFPa6IwGJ_iG+Drkft70F</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>tVSRYVzya5B_e1nlauhm/uE</eid>
+            <durationType>whole</durationType>
+            <Note>
+              <eid>bXuDKsEkvqP_UeiXD8qLr0I</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>u3zp8Zrh87L_Q7zoQREAJNB</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>x3uGBTYolgF_km3pe5NIxM</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>Lkwksu+OGPE_94Dq176SWeB</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>MN/s5yzdWdJ_tlqlub8BuRE</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>fsCHQGypDCL_OmmqiK+qxHI</eid>
+            <dots>1</dots>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>86LXx73r64L_cPi9KLZX/mC</eid>
+              <pitch>61</pitch>
+              <tpc>21</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>kdBXAU+qepP_erpzxZ92DGK</eid>
+            <durationType>16th</durationType>
+            <Note>
+              <eid>UIv3lvZBhXL_6gLiFa127hI</eid>
+              <pitch>61</pitch>
+              <tpc>21</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>Ar8c3Tem0ME_ueGn7Xq8jqE</eid>
+            <durationType>16th</durationType>
+            <Note>
+              <eid>TchK7bJX8BC_7qGgGCEqtYB</eid>
+              <pitch>63</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>pc6Hcmk1ciL_XfWcSeYvw4P</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>tumV5NVXFmL_yo5XAnZtSIE</eid>
+              <pitch>64</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>aQX49YB97sP_Mfmd3z+rmN</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>TwBvzvjAU9O_7fnzJYfH7+I</eid>
+              <pitch>66</pitch>
+              <tpc>20</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>YOqk7syNM/K_6mRQ5JKdG2E</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>2TJgeIsf4KF_jTXMD989yCH</eid>
+              <pitch>69</pitch>
+              <tpc>17</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>/B2vqzJ9GbH_ui5KB0wkCCJ</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>O6h69Ekym_JDizQPr4iW</eid>
+              <pitch>66</pitch>
+              <tpc>20</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>DpKEcYyK6CO_FVm734G2tOB</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>kroAU9DbImD_PKU41MGhItL</eid>
+              <pitch>64</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>pkUZ8mGkIHO_ThnoBHrPeIE</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>6MHz1occ4kG_FoWN4Dn0jtC</eid>
+              <pitch>61</pitch>
+              <tpc>21</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>ZAK3vULR7WM_2lIqzY9PjQD</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>wh3Wlt25N6N_QxyFEH18W2J</eid>
+              <pitch>63</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Spanner type="HairPin">
+            <HairPin>
+              <subtype>1</subtype>
+              <eid>HTVfpd+iVrO_Ww3MqlRZQCJ</eid>
+              </HairPin>
+            <next>
+              <location>
+                <fractions>1/2</fractions>
+                </location>
+              </next>
+            </Spanner>
+          <Chord>
+            <eid>24AVTfbEmUK_qTnVdY7FadL</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>YSJDtyGgu2O_1bL9k+xnTpC</eid>
+              <pitch>61</pitch>
+              <tpc>21</tpc>
+              </Note>
+            </Chord>
+          <Spanner type="HairPin">
+            <prev>
+              <location>
+                <fractions>-1/2</fractions>
+                </location>
+              </prev>
+            </Spanner>
+          <Rest>
+            <eid>ZZUHDxfpF9H_3PSo0N48CJM</eid>
+            <durationType>half</durationType>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>XsJ1jbHW6/B_sfT8nCbay1D</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>oi+g1cjteqG_kENsUtzhykG</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>vEqW7Kr7QcF_7IwsQAI8HpN</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>BCHQoFaY6+B_phOg2omAd5L</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>JQeQ9m3KD4J_g59+whbR2fH</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>51fB4XLrUcI_puW7YEH9xON</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>4u82sG/jMaK_qH/oiqwMtnG</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>9KTvgdxzB5N_LQCuol+r2lC</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>TRdy4z5K9LD_fGMF+O3r7JL</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <KeySig>
+            <eid>evpz2pipRrD_7byJbio4SYG</eid>
+            <concertKey>5</concertKey>
+            </KeySig>
+          <Dynamic>
+            <subtype>mf</subtype>
+            <velocity>96</velocity>
+            <eid>Q8EfxfQbZtN_XUo2IxhZJQF</eid>
+            </Dynamic>
+          <Chord>
+            <eid>LwnYUVIxDPO_UzmZmVrXqiH</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>A7OQsYgASgD_GUQwqX3vj4M</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>6pse2igyB8C_3u0PPzF+0jI</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>U5Orv3URM+K_Cj5her06HtO</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>gHcJaupMRMD_+9sGGVtU14O</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>T0YZhcrQaoC_HjY5jfydTvD</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>swbJxog5+vJ_zmuJFigaDrN</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>BvmqkpSwpQL_nM1kKXR6RyG</eid>
+              <pitch>40</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>W44uKTiLwlE_lKhlTiZduQI</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>rOiQg9cUtLP_54yFHq6buJO</eid>
+              <pitch>42</pitch>
+              <tpc>20</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>+Ev3L4uKyCK_q/zqZjonpYP</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>df8TIfTxsoG_+2hn7Z+ekH</eid>
+              <pitch>42</pitch>
+              <tpc>20</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>Q3Lvu0JlrsJ_1orxL3UljqC</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>ZPAj7xQXgCD_PmVXO97LjIF</eid>
+              <pitch>42</pitch>
+              <tpc>20</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>oqJDrg5LYfN_uiGigXxLiJH</eid>
+            <dots>1</dots>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>qr8bPIP+G6P_ohiHgMXAjtC</eid>
+              <pitch>44</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>1rN15yZisRD_asVtCfsZlQG</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>lRX5zLUBRs_sGq/cr+QW8G</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>739O/pWpjq_dNM/j+SPV8L</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>yoR+PBCQtkD_wikEgppmm/L</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>t5apfm/REFH_T/f2OvmZPNI</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>Pfo5u0A44mH_xiHhaXR7dgD</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>hnD2eHfE4HK_dSbwgkksJDN</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>2n4iNDOzxgG_uRIdN/vccsG</eid>
+              <pitch>42</pitch>
+              <tpc>20</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>RaljoeeZAMP_P+3hCynsEBM</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>7L1409EYU2G_CUy61M6EDzF</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Spanner type="HairPin">
+            <HairPin>
+              <subtype>0</subtype>
+              <beginHookHeight>-1.9</beginHookHeight>
+              <endHookHeight>-1.9</endHookHeight>
+              <eid>YMLgjbe7akH_Z5sQIcHLelC</eid>
+              </HairPin>
+            <next>
+              <location>
+                <measures>2</measures>
+                </location>
+              </next>
+            </Spanner>
+          <Chord>
+            <eid>JBAXWSdVEXO_mWErnqG7ZhO</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>uA3zyXYyYUG_syHOUAEI4xK</eid>
+              <pitch>46</pitch>
+              <tpc>24</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>4DF5W62b3CI_/OprAM0dDQC</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>9uAj6j5xxNF_t/9Ykg0mhKJ</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>1xZ+gJWuexC_sU9xzUmmbEN</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>9YE/A78P74L_JfqMsKa050M</eid>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                <eid>2ISSkqqH83N_rHQlrL6SM7</eid>
+                </Accidental>
+              <pitch>41</pitch>
+              <tpc>13</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>ixNQcN+cd3G_Ilf3zDNmq9</eid>
+            <durationType>half</durationType>
+            <Note>
+              <eid>R8ZWfh2yAhG_nTnQ5eomjXB</eid>
+              <pitch>51</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Spanner type="HairPin">
+            <prev>
+              <location>
+                <measures>-2</measures>
+                </location>
+              </prev>
+            </Spanner>
+          <Chord>
+            <eid>eK8Kr+4/cAF_vSoiQpM0wRJ</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>aCR19MOzYMP_S4F7xClZk9H</eid>
+              <pitch>56</pitch>
+              <tpc>22</tpc>
+              </Note>
+            </Chord>
+          <Rest>
+            <eid>L/0O8HvpBNC_B8pWYMAUq7B</eid>
+            <durationType>quarter</durationType>
+            </Rest>
+          <Rest>
+            <eid>10uN3eNoUsO_fimEG5DP1gH</eid>
+            <durationType>half</durationType>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>6xa00bKAzyE_nY+9Uw1m7cP</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>BRCp69m/wgL_Tv0nvHKFucI</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>3AB6MqWbGSM_HiTVaVuZCeO</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>ereiM1qSwFM_3J2bfKFIzcP</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>MFBWsoo0ZKE_VQLP51QE0hG</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <KeySig>
+            <eid>qjL613k8czP_ZS+x6PRrqLO</eid>
+            <concertKey>6</concertKey>
+            </KeySig>
+          <Rest>
+            <eid>rQ4PmrVGj4G_GlgFhLNLam</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>32dIUPU3uFF_oRaZoLFCgyJ</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>qB024orfE/B_ipYbVWyxiqP</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>JMnswPKU1vL_fRf+eidyocK</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>oFkqx6fL7FL_yFetq5AnIfI</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>HDz80bk3dUL_eqvZBHmHzdC</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>kNdueIEHecG_dWaNkCKfFUB</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>plftir1pL6O_S4CIgRXJbmF</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          <BarLine>
+            <subtype>double</subtype>
+            <eid>NRgKYWgRDlF_pCjrcHtKGXB</eid>
+            </BarLine>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <KeySig>
+            <eid>BCnPgNCtCWI_d1+vrV3UyTF</eid>
+            <concertKey>5</concertKey>
+            </KeySig>
+          <Dynamic>
+            <subtype>f</subtype>
+            <velocity>96</velocity>
+            <eid>JdzvWmgbhTI_eVPNbITgZL</eid>
+            </Dynamic>
+          <Chord>
+            <eid>4ha/iAAUCRO_pJhexcQp2fH</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>xgeJId0ycpO_+ereNSuRbUH</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>l0wXSu7+gRF_G0oLnutvJ3B</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>5T7xNFjkvZM_U1MIsOuZvsF</eid>
+              </Articulation>
+            <Note>
+              <eid>aHhDpXVw88D_mdMT7UW+ieI</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>NHou6rBDkuG_R08LyEnmyEO</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>+fymst1g2sJ_+nFvFBF2RNM</eid>
+              </Articulation>
+            <Note>
+              <eid>2pjO3M8wNZI_Zj2EG7tFBR</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>8Br/+kHQtWC_OrjvvT2QbaG</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>dW4rr13A6FE_G7a2RsCZLsC</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>2SUCMljfDuI_AfUQsWHhduH</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>/sCAlDSCbfB_k7bUApqKQbF</eid>
+              </Articulation>
+            <Note>
+              <eid>eCDDTQEl0TK_u6Suo7ENzAC</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>vWPX+fQcznO_OOkFMrt8C+B</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>g4oe0hkrF8K_qbt2kYFlXlC</eid>
+              </Articulation>
+            <Note>
+              <eid>QAKMwAqOs4B_oau6VKi22mK</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>veGMtjANiwJ_WbeZPk+5VUM</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>ik1HaEg3jPP_I9wHKud4ijI</eid>
+              </Articulation>
+            <Note>
+              <eid>tlwfSpI4avF_/WWD14wciIJ</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>mdSM0960vy_s/GFP5vHWWO</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>rsOsTnjEujE_uKiMmLwRENO</eid>
+              </Articulation>
+            <Note>
+              <eid>FQ2nhmATPgE_VnBUXdomQ9</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>W3wuHzFOh2P_eB19rA5U2mK</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>QVxVBnY0j8E_a5ch3xGcjNG</eid>
+              </Articulation>
+            <Note>
+              <eid>U4qDhgRqDtF_PMOTm939mIO</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>JhQDCxYKeNJ_7D7mUVTFgJP</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>/PRwldYtYlD_j0Rqo/1USlM</eid>
+              <Spanner type="Tie">
+                <Tie>
+                  <eid>jGGjQKm0AOG_QNYt6hmd1+C</eid>
+                  </Tie>
+                <next>
+                  <location>
+                    <fractions>1/8</fractions>
+                    </location>
+                  </next>
+                </Spanner>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>+cwwX5kyv5M_Znbs7RvtdOG</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>s2ONuK8n9t_h7aobqJif+P</eid>
+              </Articulation>
+            <Note>
+              <eid>hg7h0yBhfv_42sqyxwDggD</eid>
+              <Spanner type="Tie">
+                <prev>
+                  <location>
+                    <fractions>-1/8</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>owLtgDjmz1B_M+Q0jWjgl1K</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>IEEsrUsB+eB_ii4bLrY/d2H</eid>
+              </Articulation>
+            <Note>
+              <eid>WRB0YadbFoJ_wgY24cVA1yP</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>pQjOL2Bg8ZP_Vl8DxL0eG1</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>J6jA1TCcngN_Ax7NVT6FlAF</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>TUb59r5La3L_6mr79gaQCjI</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>qmrKJL8uztL_12ANgp0zsQJ</eid>
+              </Articulation>
+            <Note>
+              <eid>DEnWbmxuSyM_2zS8Kwel85P</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>8ftwHXVZ0xP_95VrOKHACqG</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>8nlO2xGwU4B_fkm5cBqZOeJ</eid>
+              </Articulation>
+            <Note>
+              <eid>7TaNC6+jXqB_KLJrhteaFFM</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>pXDM9scML/_6pM39KH67KN</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>pDD9b+a+HAF_gW+ZO4Q/8VB</eid>
+              </Articulation>
+            <Note>
+              <eid>D7ZD5ZHpD2P_tDX/OVqzwSK</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>bDO/D/BWdzK_BOo0tb2yLF</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>xUBofcMmLVO_hTH24no+KAJ</eid>
+              </Articulation>
+            <Note>
+              <eid>Pq7bvhOlyGI_ibv2kjpSVxN</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>5GoY8tsiE8E_3HKgF1+wt4N</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>Sp0I5DX5luF_H72uFSgdo5</eid>
+              </Articulation>
+            <Note>
+              <eid>1sW+8/jAXD_a7TptzblvHC</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>eYmsNAnaI1D_9fDPstUEjUE</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>bwe0YkFnKjG_atmhSmt7w8E</eid>
+              <Spanner type="Tie">
+                <Tie>
+                  <eid>m4xrFK/TX2N_DVXt7wvlr2N</eid>
+                  </Tie>
+                <next>
+                  <location>
+                    <fractions>1/8</fractions>
+                    </location>
+                  </next>
+                </Spanner>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>upsjCD4xR2J_91ieNIQqTJO</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>UFRCYKegqCB_B9EnlGa72iF</eid>
+              </Articulation>
+            <Note>
+              <eid>0EhJSxv1wAK_/BuFpT5DdkO</eid>
+              <Spanner type="Tie">
+                <prev>
+                  <location>
+                    <fractions>-1/8</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>JedbT0BzAwH_J008UxOvgvE</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>4rLhdew0jlD_7jPHQq12puG</eid>
+              </Articulation>
+            <Note>
+              <eid>ReXzwS9zHTF_8T9LDcI+9EN</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>+qmo+LK0d4B_r+xnbiUJomF</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>zAiUKOBUYSH_k13lb1YO1RI</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>3c3iSPb42aM_7taZjJL8lXN</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>QE/deaCZS9C_ZiJw5nV6ISI</eid>
+              </Articulation>
+            <Note>
+              <eid>GRNsDDmZ1mP_dq/H0r7YTIP</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>C6zJPUbX2qO_ow2RcysEaoO</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>9Qdj3eGqKSK_Rc9jelXKX2E</eid>
+              </Articulation>
+            <Note>
+              <eid>SNU+VY5nK8D_e63CBoFdSDO</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>jECUQhFn9oP_wHKqiB0GNUB</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>R2NiZzWr7kJ_a9mIieltwkO</eid>
+              </Articulation>
+            <Note>
+              <eid>IuNdHYficvE_fov+UdXdqpB</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>Wgct6HMlC8O_hbTG9cq+Y0G</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>ezr2Ek2+gNE_IvTrMXULbiN</eid>
+              </Articulation>
+            <Note>
+              <eid>TaD8gkGGV7E_mDzhyuCaxgG</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>qkeBsC1lMFO_VqwHYCQGEQP</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>RRBidu+1TPL_EaoYcB+AoYI</eid>
+              </Articulation>
+            <Note>
+              <eid>rfSxTIkf+nM_TCrnD9cw9PB</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>1MG2niM63j_0wnX8hq9cWE</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>LcPt3dx2H8I_LDnYmdkb1+D</eid>
+              <Spanner type="Tie">
+                <Tie>
+                  <eid>cHbdXsDOrF_4VS5IuqzqtI</eid>
+                  </Tie>
+                <next>
+                  <location>
+                    <fractions>1/8</fractions>
+                    </location>
+                  </next>
+                </Spanner>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>rDcUcZ4z3QD_1jRHCR1AA6P</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>KeezUQYBFhN_6TVw7pKUyeL</eid>
+              </Articulation>
+            <Note>
+              <eid>Kn9U6dgqO9F_2GRGA3OFqnO</eid>
+              <Spanner type="Tie">
+                <prev>
+                  <location>
+                    <fractions>-1/8</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>Hyiyyd4C49C_QdPTItmFt3J</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>wM8uejkKvs_4lBFxPbBGQJ</eid>
+              </Articulation>
+            <Note>
+              <eid>5sQyycSuSCN_cHwHTm2YEAM</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>tq2vK3skYyG_zzi86mNiF9G</eid>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>bgp85Zh8qBJ_5kYqwoJtQPL</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Rest>
+            <eid>AKLpIxmvdoI_S0h7vJLC62P</eid>
+            <durationType>16th</durationType>
+            </Rest>
+          <Chord>
+            <eid>T5F6tw4telN_e57TrnqO0i</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articAccentBelow</subtype>
+              <eid>vMuu0N+PUhK_KaGuJk3uz5</eid>
+              </Articulation>
+            <Note>
+              <eid>2pA4xj4SwFP_aVvQ24l2x6P</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>zPRMBz/vs0C_RWrvGg+8g4M</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articAccentBelow</subtype>
+              <eid>mcMbNumzMtH_ELN4Y8BP4M</eid>
+              </Articulation>
+            <Note>
+              <eid>yyb/bxdMbPH_TlEg1K4xikM</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>iPFupAXnDBN_DNgaWnZ9ajD</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articAccentBelow</subtype>
+              <eid>NHcfmgtiy5C_bG0TJ+wRdPC</eid>
+              </Articulation>
+            <Note>
+              <eid>b2UOsAE83uE_D1d6wwsHmNM</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>zLCP1mXBBzJ_mqreWMng5gB</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>jvinrx1kdhF_DVDboqatfxJ</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>w5kFdH++yRE_uZo+oUJWfBH</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>PUEMCM8S2NN_d4E1yUpXFWO</eid>
+              </Articulation>
+            <Note>
+              <eid>Nnyzv4LdhT_lsoUqah+udC</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>SXWTQVaQo2B_1SmGx64pyJC</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>jPApx4R0d0K_0Y82IqXa5fD</eid>
+              </Articulation>
+            <Note>
+              <eid>KZNU80Ilh9F_NYXO98eAyRP</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>Mnb9IQP80fF_J2coWV+T1rB</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>Vf11+fcJrJG_7wPSWA2LrlG</eid>
+              </Articulation>
+            <Note>
+              <eid>0rtMkTKlfJG_CJ1csvwebQO</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>gqtJXNOSuLB_gUCgGVyjWKD</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>B2AT+S5x+uD_Sq+vu74jvwF</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>4GbwCwJYE5K_Prgv2D+huVK</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>AogzCo0vBiD_meji+CaQ9DL</eid>
+              </Articulation>
+            <Note>
+              <eid>ic0yrwTwx3L_WuwHfdR1nwG</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>FAOsLqRsAkF_hF/MYi16MVB</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>BxitQ3qEV4G_aH15bgzcJWL</eid>
+              </Articulation>
+            <Note>
+              <eid>ZFvJyNCnQRK_k2IPkTN2qFD</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>DBVrljT4iXI_T94gNi22kMP</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>vzzTLiSN99N_+HF8jujYzEF</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>0rgqAgTo8X_5HyXTeP4DAI</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>fTphgyXI5SK_HLxgwowlEYL</eid>
+              </Articulation>
+            <Note>
+              <eid>XFiiTgkl7YG_dFjPyoufq4C</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>cucZUh53B1K_B4XjpNLEoFI</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>dTHqx1E1MnB_P8kO19TMQtN</eid>
+              </Articulation>
+            <Note>
+              <eid>Pl+UfUjoEuM_jv8zi8Uqk9C</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>EHBscTgHH5N_wWTkKbkGPuI</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>DtvrEXG3ACF_BAAaA8raqjH</eid>
+              </Articulation>
+            <Note>
+              <eid>5Vomow4NaGO_gVwwH6yWt2</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>KgmcAfpny1K_4NEUtXRXolJ</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>RheYHXNqgVI_WoVv7jPjDUM</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>qm2PqVAtifN_mlqVz8T5eoM</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>Jd82IBrTNrK_wuxcKaDS7dI</eid>
+              </Articulation>
+            <Note>
+              <eid>F1Ves56iTtB_rsD8KewTHkE</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>ou+dBYNCTSD_hYuArrRI1lJ</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>2yWRgLDtIxN_NcIWtky3HAD</eid>
+              </Articulation>
+            <Note>
+              <eid>GNTrRuWE0tJ_x0Ad5XKgeeF</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>zUtZTGLEhGN_FgC0QIFKDeI</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>4OfQWcpGEZH_cPlq6EjnUsD</eid>
+              <pitch>40</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>L2Ms8HYwH4L_e4s4HOM/4xN</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>QRh3vXsXPnM_ZIQP1tZDGa</eid>
+              </Articulation>
+            <Note>
+              <eid>cutYWSpU+CL_RFp8+UTDunD</eid>
+              <pitch>40</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>mIfuMwRamIN_vJf4uZ2wEsG</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>J60KvgZz7oL_dxxIrxpwAZD</eid>
+              </Articulation>
+            <Note>
+              <eid>n/ccfdjCgeB_/FbGZkHVKN</eid>
+              <pitch>40</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>oI2wJqExLKN_WQ9GBshwuxK</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>pu4rqht8pvD_OsYMWHjYNGP</eid>
+              </Articulation>
+            <Note>
+              <eid>EvO0eXSjmTD_xxK+sgElOcL</eid>
+              <pitch>40</pitch>
+              <tpc>18</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>ZJ4U7kE8qmB_est3TU/5xlB</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>trKFigMySyE_4z4AdNe2LoD</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>i0ft0HNSBAE_RY8B/4xerjH</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>1CvoPp3AEzL_akOSgxv/C0F</eid>
+              </Articulation>
+            <Note>
+              <eid>FkvfZ3cr0TC_UVGGdiQH4UJ</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>0CoVqAMCXyP_WuhoXaxvimN</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>9tfidRj/HVJ_BGx4umMtbRG</eid>
+              </Articulation>
+            <Note>
+              <eid>iDOsMannGdG_dgtDUahXEyO</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>FIdZsprJzON_Nazm1FkJS9</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>kEzmlmGsciJ_iiZ8nJ1GBZJ</eid>
+              </Articulation>
+            <Note>
+              <eid>wYxUHiYtmrN_HXjnbrxEMSF</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <eid>9U9ewGlWVWB_4o36UCrTuXP</eid>
+            <dots>1</dots>
+            <durationType>eighth</durationType>
+            <Note>
+              <eid>wswhNgNZgwN_5b8jkC73XD</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>a4SYUCCHvBI_rjWE1D3z5JJ</eid>
+            <durationType>16th</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>9m+UtPBV96O_tRnTKhiVGMH</eid>
+              </Articulation>
+            <Note>
+              <eid>XHsLb57ftfM_Vfx/ff7LmEE</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>5j8OqkFqCsF_Zpok8leGTcH</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>x8QNLVCNj8G_IxzAG7IaLtG</eid>
+              </Articulation>
+            <Note>
+              <eid>PZEFPz36hnE_K4vPNyqMorK</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>2+8B7L2dwVI_uoZC9JbGHqD</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>dka6FeAg9OI_AF+zRIxqPoC</eid>
+              </Articulation>
+            <Note>
+              <eid>u6xWK/hXqVH_rTNPmfho7kD</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>CCfppGXU8EJ_rUixhjUK2LP</eid>
+            <durationType>quarter</durationType>
+            <Note>
+              <eid>ATKF9XwmohG_bR7sM7B4CVE</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>olegotUz4sE_yo9JJw6Up5K</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>OTRJ0Dn9d9N_znRCg7E+XcE</eid>
+              </Articulation>
+            <Note>
+              <eid>eeoxBzYXlCK_h9G0lZEQYNC</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <eid>xXhyjMqmXpM_jn0hmbOlk7B</eid>
+            <durationType>eighth</durationType>
+            <Articulation>
+              <subtype>articStaccatoBelow</subtype>
+              <eid>x5vNPoM9ewC_QDe4mEeOx7H</eid>
+              </Articulation>
+            <Note>
+              <eid>KcRG6bGKw6H_Tq9HoIi9CYO</eid>
+              <pitch>39</pitch>
+              <tpc>23</tpc>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>y5jvng7IiUK_A6gTsIabLmI</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>1mbsz/JhQ1N_qwrnID78wlH</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>rVpvKhXRCq_QCOYttyTEWB</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>v5t/oA47LVK_ODYTTvOrm2P</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>QsPalTJ1VnN_RUOcaOFsBC</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>mFx57M8SViN_BHe4Ynlt2SH</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>YbS2QXk//dM_ERKcL7PpAAC</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>swdSUMTBILO_wqXgsrhnd6C</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>JQl43Oc0OTI_qyIgPvndZdD</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>kE2JxU1WRLC_f5nVr9iQmW</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>ssDhs14E3fF_7CSqUCIwGkK</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>UJ3u0K/nsFK_b60JntzXrLP</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>r9ntjZRpDtG_1JCzSH8IbJC</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>mcOK4DAoO3_lTfGN2Cm91I</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>vmabfQ7ocAP_bpYhn0JEdoO</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>cd/el/vRxmB_lviP5XnawEM</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>CQwc/bfGr2B_RlDoerf4soM</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>RGC444lF92F_XHAMQ1pndhM</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>zMCr8v8l+XH_RYiQX+N7G+P</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>MQUHIy2PrZP_L3zXPZQSUjK</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>mjzoNwplcWC_pOaevgaZDMG</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>/K3n6Nc4LUH_VDmzHP6DMmE</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>IiAUBTqxwZF_blaVA91FmbI</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>LDXlPt27QeK_lxurGd7158E</eid>
+            <durationType>measure</durationType>
+            <duration>4/4</duration>
+            </Rest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Rest>
+            <eid>PQH8jQuM3GK_1oOWmDMTdIE</eid>
             <durationType>measure</durationType>
             <duration>4/4</duration>
             </Rest>

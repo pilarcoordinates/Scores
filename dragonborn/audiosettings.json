@@ -52,54 +52,10 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
-                        "presetBank": "0",
-                        "presetName": "Grand Piano",
-                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\0",
-                    "type": "fluid_soundfont",
-                    "vendor": "Fluid"
-                },
-                "unitConfiguration": {
-                }
-            },
-            "instrumentId": "violoncello",
-            "out": {
-                "auxSends": [
-                    {
-                        "active": true,
-                        "signalAmount": 0.30000001192092896
-                    },
-                    {
-                        "active": true,
-                        "signalAmount": 0.30000001192092896
-                    }
-                ],
-                "balance": 0,
-                "fxChain": {
-                },
-                "volumeDb": 0
-            },
-            "partId": "6",
-            "soloMuteState": {
-                "mute": false,
-                "solo": false
-            }
-        },
-        {
-            "in": {
-                "resourceMeta": {
-                    "attributes": {
-                        "playbackSetupData": "last.last.last",
-                        "presetBank": "0",
-                        "presetName": "Grand Piano",
-                        "presetProgram": "0",
-                        "soundFontName": "MS Basic"
-                    },
-                    "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\0",
+                    "id": "MS Basic",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -134,13 +90,86 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
-                        "presetBank": "0",
-                        "presetName": "Grand Piano",
-                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\0",
+                    "id": "MS Basic",
+                    "type": "fluid_soundfont",
+                    "vendor": "Fluid"
+                },
+                "unitConfiguration": {
+                }
+            },
+            "instrumentId": "violoncello",
+            "out": {
+                "auxSends": [
+                    {
+                        "active": true,
+                        "signalAmount": 0.30000001192092896
+                    },
+                    {
+                        "active": true,
+                        "signalAmount": 0.30000001192092896
+                    }
+                ],
+                "balance": 0,
+                "fxChain": {
+                },
+                "volumeDb": 0
+            },
+            "partId": "6",
+            "soloMuteState": {
+                "mute": false,
+                "solo": false
+            }
+        },
+        {
+            "in": {
+                "resourceMeta": {
+                    "attributes": {
+                        "playbackSetupData": "last.last.last",
+                        "soundFontName": "MS Basic"
+                    },
+                    "hasNativeEditorSupport": false,
+                    "id": "MS Basic",
+                    "type": "fluid_soundfont",
+                    "vendor": "Fluid"
+                },
+                "unitConfiguration": {
+                }
+            },
+            "instrumentId": "viola",
+            "out": {
+                "auxSends": [
+                    {
+                        "active": true,
+                        "signalAmount": 0.30000001192092896
+                    },
+                    {
+                        "active": true,
+                        "signalAmount": 0.30000001192092896
+                    }
+                ],
+                "balance": 0,
+                "fxChain": {
+                },
+                "volumeDb": 0
+            },
+            "partId": "3",
+            "soloMuteState": {
+                "mute": false,
+                "solo": false
+            }
+        },
+        {
+            "in": {
+                "resourceMeta": {
+                    "attributes": {
+                        "playbackSetupData": "last.last.last",
+                        "soundFontName": "MS Basic"
+                    },
+                    "hasNativeEditorSupport": false,
+                    "id": "MS Basic",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -175,20 +204,17 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
-                        "presetBank": "0",
-                        "presetName": "Grand Piano",
-                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\0",
+                    "id": "MS Basic",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
                 "unitConfiguration": {
                 }
             },
-            "instrumentId": "viola",
+            "instrumentId": "violin",
             "out": {
                 "auxSends": [
                     {
@@ -205,7 +231,7 @@
                 },
                 "volumeDb": 0
             },
-            "partId": "3",
+            "partId": "1",
             "soloMuteState": {
                 "mute": false,
                 "solo": false
@@ -254,20 +280,17 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
-                        "presetBank": "0",
-                        "presetName": "Grand Piano",
-                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\0",
+                    "id": "MS Basic",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
                 "unitConfiguration": {
                 }
             },
-            "instrumentId": "violin",
+            "instrumentId": "violoncello",
             "out": {
                 "auxSends": [
                     {
@@ -284,7 +307,7 @@
                 },
                 "volumeDb": 0
             },
-            "partId": "1",
+            "partId": "7",
             "soloMuteState": {
                 "mute": false,
                 "solo": false
