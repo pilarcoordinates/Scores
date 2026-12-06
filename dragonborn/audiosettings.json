@@ -52,10 +52,13 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
+                        "presetBank": "0",
+                        "presetName": "Viola",
+                        "presetProgram": "41",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic",
+                    "id": "MS Basic\\0\\41",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -77,7 +80,7 @@
                 "balance": 0,
                 "fxChain": {
                 },
-                "volumeDb": 0
+                "volumeDb": 1.2999999523162842
             },
             "partId": "4",
             "soloMuteState": {
@@ -90,10 +93,13 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
+                        "presetBank": "0",
+                        "presetName": "Cello",
+                        "presetProgram": "42",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic",
+                    "id": "MS Basic\\0\\42",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -115,7 +121,7 @@
                 "balance": 0,
                 "fxChain": {
                 },
-                "volumeDb": 0
+                "volumeDb": 0.699999988079071
             },
             "partId": "6",
             "soloMuteState": {
@@ -128,10 +134,13 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
+                        "presetBank": "0",
+                        "presetName": "Viola",
+                        "presetProgram": "41",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic",
+                    "id": "MS Basic\\0\\41",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -153,7 +162,7 @@
                 "balance": 0,
                 "fxChain": {
                 },
-                "volumeDb": 0
+                "volumeDb": 1.2999999523162842
             },
             "partId": "3",
             "soloMuteState": {
@@ -166,10 +175,13 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
+                        "presetBank": "0",
+                        "presetName": "Violin",
+                        "presetProgram": "40",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic",
+                    "id": "MS Basic\\0\\40",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -191,7 +203,7 @@
                 "balance": 0,
                 "fxChain": {
                 },
-                "volumeDb": 0
+                "volumeDb": 2
             },
             "partId": "2",
             "soloMuteState": {
@@ -204,10 +216,13 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
+                        "presetBank": "0",
+                        "presetName": "Violin",
+                        "presetProgram": "40",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic",
+                    "id": "MS Basic\\0\\40",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -229,7 +244,7 @@
                 "balance": 0,
                 "fxChain": {
                 },
-                "volumeDb": 0
+                "volumeDb": 0.699999988079071
             },
             "partId": "1",
             "soloMuteState": {
@@ -267,7 +282,7 @@
                 "balance": 0,
                 "fxChain": {
                 },
-                "volumeDb": 0
+                "volumeDb": 1.2999999523162842
             },
             "partId": "5",
             "soloMuteState": {
@@ -280,10 +295,13 @@
                 "resourceMeta": {
                     "attributes": {
                         "playbackSetupData": "last.last.last",
+                        "presetBank": "0",
+                        "presetName": "Grand Piano",
+                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic",
+                    "id": "MS Basic\\0\\0",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
