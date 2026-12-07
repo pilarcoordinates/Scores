@@ -15082,10 +15082,6 @@
           <Chord>
             <eid>d7RsuIsk1vH_RLAOxAhKoRP</eid>
             <durationType>eighth</durationType>
-            <Articulation>
-              <subtype>articAccentBelow</subtype>
-              <eid>X4wpiCffFl_GXgXlQx3VaN</eid>
-              </Articulation>
             <Note>
               <eid>nyotDGu/W9G_718QaeDCNDL</eid>
               <pitch>59</pitch>
@@ -15095,10 +15091,6 @@
           <Chord>
             <eid>Hk8Iidv2pFD_Lz0e5b/pwaF</eid>
             <durationType>eighth</durationType>
-            <Articulation>
-              <subtype>articAccentBelow</subtype>
-              <eid>t44rpf1O7gD_m78LJD/h5DC</eid>
-              </Articulation>
             <Note>
               <eid>wvotdCDoK/M_ZSuXV3G9f5K</eid>
               <pitch>57</pitch>
@@ -15108,10 +15100,6 @@
           <Chord>
             <eid>QcnftNHLcpJ_BXVwRj+KPeC</eid>
             <durationType>eighth</durationType>
-            <Articulation>
-              <subtype>articAccentBelow</subtype>
-              <eid>7cXRM1Mv9kJ_mDiG0sjIXjI</eid>
-              </Articulation>
             <Note>
               <eid>I43KwAvdjzB_ElecIfCXmLJ</eid>
               <pitch>59</pitch>
@@ -15121,10 +15109,6 @@
           <Chord>
             <eid>WwLvZU84YeF_n2nhnDbIwNC</eid>
             <durationType>eighth</durationType>
-            <Articulation>
-              <subtype>articAccentBelow</subtype>
-              <eid>u4YrsxCuRVG_/PYSqKAJ3LN</eid>
-              </Articulation>
             <Note>
               <eid>WLXv2Xzo2IP_qcAueN3OQDK</eid>
               <pitch>62</pitch>
@@ -15148,6 +15132,10 @@
           <Chord>
             <eid>yA+cCdHFBIM_5lJJCs5C1XD</eid>
             <durationType>quarter</durationType>
+            <Articulation>
+              <subtype>articAccentAbove</subtype>
+              <eid>kufFxzsIzwB_l+A27CgT27O</eid>
+              </Articulation>
             <Note>
               <eid>xv2573HlK1C_spnvTxiEGEI</eid>
               <pitch>66</pitch>
@@ -20322,10 +20310,6 @@
             <velocity>80</velocity>
             <eid>YRgOa8wwstL_PqX4PA7X/ZH</eid>
             </Dynamic>
-          <PlayTechAnnotation>
-            <eid>wEWLWUrbUIK_GRqZ+VI+G3B</eid>
-            <text>Arco</text>
-            </PlayTechAnnotation>
           <Chord>
             <eid>DDD2fht7u+J_/Mu7nbqHXDP</eid>
             <durationType>16th</durationType>
