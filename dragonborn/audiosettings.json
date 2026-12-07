@@ -150,7 +150,7 @@
             },
             "partId": "5",
             "soloMuteState": {
-                "mute": false,
+                "mute": true,
                 "solo": false
             }
         },
@@ -160,12 +160,12 @@
                     "attributes": {
                         "playbackSetupData": "last.last.last",
                         "presetBank": "0",
-                        "presetName": "Violin",
-                        "presetProgram": "40",
+                        "presetName": "Grand Piano",
+                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\40",
+                    "id": "MS Basic\\0\\0",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -201,12 +201,12 @@
                     "attributes": {
                         "playbackSetupData": "last.last.last",
                         "presetBank": "0",
-                        "presetName": "Violin",
-                        "presetProgram": "40",
+                        "presetName": "Grand Piano",
+                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\40",
+                    "id": "MS Basic\\0\\0",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -242,12 +242,12 @@
                     "attributes": {
                         "playbackSetupData": "last.last.last",
                         "presetBank": "0",
-                        "presetName": "Viola",
-                        "presetProgram": "41",
+                        "presetName": "Grand Piano",
+                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\41",
+                    "id": "MS Basic\\0\\0",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -283,12 +283,12 @@
                     "attributes": {
                         "playbackSetupData": "last.last.last",
                         "presetBank": "0",
-                        "presetName": "Cello",
-                        "presetProgram": "42",
+                        "presetName": "Grand Piano",
+                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\42",
+                    "id": "MS Basic\\0\\0",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
@@ -324,12 +324,12 @@
                     "attributes": {
                         "playbackSetupData": "last.last.last",
                         "presetBank": "0",
-                        "presetName": "Viola",
-                        "presetProgram": "41",
+                        "presetName": "Grand Piano",
+                        "presetProgram": "0",
                         "soundFontName": "MS Basic"
                     },
                     "hasNativeEditorSupport": false,
-                    "id": "MS Basic\\0\\41",
+                    "id": "MS Basic\\0\\0",
                     "type": "fluid_soundfont",
                     "vendor": "Fluid"
                 },
